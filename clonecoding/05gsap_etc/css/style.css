@@ -568,10 +568,10 @@ nav {
   border-radius: 22px;
   padding: clamp(28px, 4vw, 54px);
   background:
-    linear-gradient(13deg, color-mix(in oklch, #d78737 18%, white), transparent 62%),
-    radial-gradient(ellipse at 20% 30%, #d78737 0 18%, transparent 52%),
-    radial-gradient(ellipse at 78% 42%, #c0aa68 0 20%, transparent 56%),
-    linear-gradient(180deg, color-mix(in oklch, #c0aa68 38%, white), color-mix(in oklch, #d78737 24%, black));
+    linear-gradient(135deg, color-mix(in oklch, #ff8a1e 18%, white), transparent 62%),
+    radial-gradient(ellipse at 20% 30%, #ff8a1e 0 18%, transparent 52%),
+    radial-gradient(ellipse at 78% 42%, #ffe2a6 0 20%, transparent 56%),
+    linear-gradient(180deg, color-mix(in oklch, #ffe2a6 38%, white), color-mix(in oklch, #ff8a1e 24%, black));
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -614,15 +614,13 @@ nav {
 /* pin_scene */
 .pin_scene {
   height: 100vh;
-  background-color: #3a3936;
+  background-color: #ffe2a6;
   background-image:
-    radial-gradient(ellipse at 12% 24%, color-mix(in oklch, #7d5226 84%, white) 0 16%, transparent 46%),
-    radial-gradient(ellipse at 82% 28%, color-mix(in oklch, #3a3936 76%, white) 0 18%, transparent 48%),
-    radial-gradient(ellipse at 52% 84%, color-mix(in oklch, #7d5226 52%, #3a3936) 0 22%, transparent 54%),
-    radial-gradient(circle, rgba(255, 255, 255, .18) 0 1px, transparent 1px),
-    linear-gradient(135deg, color-mix(in oklch, #3a3936 82%, black), color-mix(in oklch, #7d5226 18%, #3a3936));
-  background-size: 100% 100%, 100% 100%, 100% 100%, 10px 10px, 100% 100%;
-  background-blend-mode: screen, lighten, overlay, soft-light, normal;
+    radial-gradient(circle at 14% 18%, color-mix(in oklch, #ff8a1e 88%, white) 0 20%, transparent 44%),
+    radial-gradient(circle at 88% 28%, color-mix(in oklch, #ffe2a6 78%, white) 0 18%, transparent 42%),
+    radial-gradient(circle at 66% 88%, color-mix(in oklch, #ff8a1e 38%, #ffe2a6) 0 22%, transparent 48%),
+    linear-gradient(135deg, color-mix(in oklch, #ff8a1e 12%, white), color-mix(in oklch, #ffe2a6 32%, black));
+  background-blend-mode: screen, lighten, multiply, normal;
   z-index: 2;
   overflow: hidden;
 }
@@ -718,7 +716,7 @@ nav {
   bottom: 18px;
   z-index: 2;
   display: inline-flex;
-  width: -content;
+  width: fit-content;
   padding: 8px 11px;
   border-radius: 999px;
   background: rgba(15, 17, 21, 0.68);
@@ -998,7 +996,7 @@ nav {
 .stats_section {
   position: relative;
   padding-block: clamp(90px, 12vw, 150px);
-  border: var(--card);
+  background: var(--card);
   z-index: 2;
   text-align: center;
   background-image: radial-gradient(circle at 20% 30%, rgba(242, 208, 70, .16), transparent 30%), linear-gradient(180deg, #11141b 30%, #11141b 58%, #0f1115 100%);
